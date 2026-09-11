@@ -240,6 +240,6 @@ notices](THIRD_PARTY_NOTICES.md) before redistributing source or binaries.
 
 ## Disclosure
 
-**SwiftReadability was vibe-coded with intent.** ChatGPT 5.6 Sol authored the
-post-0.3.2 rewrite under human direction and review. It is tested, not presumed
-perfect. Issues, corrections, and contributions are welcome.
+**This repository was vibe-coded with intent.** LLMs authored code under human
+direction and review. The work is tested, not presumed perfect. Issues,
+corrections, and contributions are welcome.
